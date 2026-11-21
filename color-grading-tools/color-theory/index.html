@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Color Theory &middot; Free OFX for Resolve &middot; Dec. 18 Studios</title>
-<meta name="description" content="Color Theory is a free OFX for Resolve that generates colour vision illusions on the timeline, with a burned in commentary overlay, a Reveal wipe, a Simulate Appearance mode, a Perceived Luminance Visualizer, dye layer and surround demos and real scene linear test images, with a DaVinci Wide Gamut / Intermediate output, for checking your colour pipeline. Metal on macOS, CUDA on Windows and Linux." />
+<meta name="description" content="Color Theory is a free OFX for Resolve that generates colour vision illusions on the timeline, with a burned in commentary overlay, a Reveal wipe, a Simulate Appearance mode, a Perceived Luminance Visualizer, dye layer and surround demos and real scene linear test images, with a DaVinci Wide Gamut / Intermediate output, for checking your colour pipeline. Metal on macOS, CUDA and OpenCL on Windows and Linux." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Courier+Prime:wght@400;700&family=Hanken+Grotesk:wght@400;500;600;700&family=Silkscreen&display=swap" rel="stylesheet" />
@@ -173,7 +173,7 @@ document.addEventListener('click', function (e) {
         <p class="eyebrow">Colour perception &middot; OFX &middot; Resolve &middot; Fusion &middot; Nuke</p>
         <div class="title-pills">
           <span class="pill"><span class="d"></span>Free, no catch</span>
-          <span class="pill node">17 built in modes</span>
+          <span class="pill node">18 built in modes</span>
         </div>
         <h1 class="title">Your eyes are<br /><em>lying to you.</em></h1>
         <p class="hero-sub">Now you can prove it on the timeline.</p>
@@ -281,12 +281,12 @@ document.addEventListener('click', function (e) {
   <div class="wrap">
     <div class="part-head reveal">
       <p class="eyebrow">Mode list</p>
-      <h2>Twenty eight demonstrations in one node.</h2>
+      <h2>Thirty demonstrations in one node.</h2>
       <p>Pick a group, pick a mode, then drive the parameters. Every figure exposes its own controls, so you can set up the exact version you want to teach from.</p>
     </div>
 
     <div class="group reveal">
-      <div class="group-head">Generated illusions &middot; 17</div>
+      <div class="group-head">Generated illusions &middot; 18</div>
       <p class="gl">These draw their own image, so you can drop the node on any clip or a solid and it takes over the frame.</p>
       <div class="mode-grid">
         <div class="mode"><span class="ico" style="--cm:var(--magenta)"></span><b>Simultaneous Contrast</b><p>Two identical patches read light or dark depending on the surround they sit in.</p></div>
@@ -306,11 +306,12 @@ document.addEventListener('click', function (e) {
         <div class="mode"><span class="ico" style="--cm:var(--cyan)"></span><b>Dye Layer Stack</b><p>Film makes colour by stacking dye layers in front of a light, so a layer can only take light away. Compare a film dye against a veil over the same checks, overlap cyan, magenta and yellow discs, or split a picture into three plates and stack them back up.</p></div>
         <div class="mode"><span class="ico" style="--cm:var(--green)"></span><b>Surround A/B</b><p>Two patches with the exact same value on two surrounds, and a readout that proves it. The one on the dark surround still looks lighter. Ride Exposure and the look holds even as the real numbers swing.</p></div>
         <div class="mode"><span class="ico" style="--cm:var(--yellow)"></span><b>Crispening Ladder</b><p>A ladder of grey steps, all the same number of stops apart, that do not look it. The steps near the surround level pull apart and the far ones bunch up. Turn on Pairs, or Grid for a board that climbs up and to the right from a black corner.</p></div>
+        <div class="mode"><span class="ico" style="--cm:var(--red)"></span><b>Negative Afterimage</b><p>Stare at the red dot on a colour inverted picture, then click Switch To Black And White. Your eyes paint the real colours back onto a black and white image for a few seconds. The longer you stare, the stronger it gets.</p></div>
       </div>
     </div>
 
     <div class="group reveal">
-      <div class="group-head">Passthru illusions &middot; 5</div>
+      <div class="group-head">Passthru illusions &middot; 6</div>
       <p class="gl">These run on the footage already in the node, so you can demonstrate the point on a real shot rather than a diagram.</p>
       <div class="mode-grid">
         <div class="mode"><span class="ico" style="--cm:var(--blue)"></span><b>Histogram Compression</b><p>Squeeze the range of the picture and watch how much of it your eye puts straight back.</p></div>
@@ -318,6 +319,7 @@ document.addEventListener('click', function (e) {
         <div class="mode"><span class="ico" style="--cm:var(--green)"></span><b>Palette Reconstruction</b><p>Reduce the image to a small palette and show how few colours a picture really needs. The Sampled From Image preset reads the frame and fills the palette in coverage order, most common colour first.</p></div>
         <div class="mode"><span class="ico" style="--cm:var(--red)"></span><b>Dye Layer Separation</b><p>Split the shot into cyan, magenta and yellow dye layers and stack them back up in front of a light, lossless at the defaults. View each layer on its own, grade with per layer gains the way a lab would, and drop Dye Purity to watch the colours go muddy.</p></div>
         <div class="mode"><span class="ico" style="--cm:var(--magenta)"></span><b>Viewing Matte</b><p>Your clip, untouched apart from the size, inside a matte you flip between two values. On a dark matte it looks brighter and punchier, on a bright matte darker and flatter. This is why a grade done in a dark room can look wrong on a bright screen.</p></div>
+        <div class="mode"><span class="ico" style="--cm:var(--cyan)"></span><b>Afterimage Passthru</b><p>The same stare and switch trick on your own shot. Invert the clip, stare at the dot, click the button, and watch the colour come back on the black and white version.</p></div>
       </div>
     </div>
 
@@ -342,7 +344,7 @@ document.addEventListener('click', function (e) {
     <div class="part-head reveal">
       <p class="eyebrow">Download &middot; Color Theory</p>
       <h2>Grab your platform build.</h2>
-      <p>Three native builds: Metal on macOS, CUDA on Windows and Linux. Download, unzip into your OFX plugins folder, and restart your host. The effect shows up under the <strong>Dec. 18 Studios</strong> group as <strong>Color Theory</strong>. It is free, and there is no licence to enter.</p>
+      <p>Three native builds: Metal on macOS, CUDA and OpenCL on Windows and Linux, so NVIDIA, AMD and Intel GPUs all render on the GPU. Download, unzip into your OFX plugins folder, and restart your host. The effect shows up under the <strong>Dec. 18 Studios</strong> group as <strong>Color Theory</strong>. It is free, and there is no licence to enter.</p>
     </div>
 
     <div class="dl-grid">
